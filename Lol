@@ -1,0 +1,19 @@
+# Программа для вычисления факториала числа  
+def factorial(n):  
+    """Вычисляет факториал числа n"""  
+    if n == 0:  
+        return 1  
+    else:  
+        return n * factorial(n-1)  
+  
+# Основная программа  
+if __name__ == "__main__":  
+    try:  
+        number = int(input("Введите число: "))  
+        if number < 0:  
+            print("Пожалуйста, введите положительное число")  
+        else:  
+            result = factorial(number)  
+            print(f"Факториал числа {number} равен {result}")  
+    except ValueError:  
+        print("Ошибка: введите целое число")  
